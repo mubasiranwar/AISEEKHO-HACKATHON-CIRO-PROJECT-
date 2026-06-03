@@ -1,0 +1,598 @@
+{
+  "signals": [
+    {
+      "id": 1001,
+      "type": "weather",
+      "icon": "🌧️",
+      "source": "Weather API",
+      "text": "URGENT: Torrential cloudburst warning for Islamabad G-10 and G-11. Extreme precipitation expected.",
+      "location": "G-10",
+      "urgency": "critical",
+      "timestamp": "17:06:56",
+      "credibility": 0.92,
+      "geolocationConf": 0.95,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": 1002,
+      "type": "social",
+      "icon": "🐦",
+      "source": "Social Media",
+      "text": "Winds are picking up in G-10, sky is pitch black! Extreme rain starting! #IslamabadStorm",
+      "location": "G-10",
+      "urgency": "medium",
+      "timestamp": "17:06:57",
+      "credibility": 0.45,
+      "geolocationConf": 0.5414420547559363,
+      "mentionVelocity": 26,
+      "tags": []
+    },
+    {
+      "id": 1003,
+      "type": "sensor",
+      "icon": "📊",
+      "source": "IoT Sensor",
+      "text": "G-10 Nullah Drainage Sensor — Reading: 1.8 (Threshold: 2.5)",
+      "location": "G-10",
+      "urgency": "low",
+      "timestamp": "17:06:57",
+      "credibility": 0.95,
+      "geolocationConf": 0.98,
+      "sensorReading": 1.8,
+      "sensorThreshold": 2.5,
+      "tags": [
+        "sensor"
+      ]
+    },
+    {
+      "id": 1004,
+      "type": "emergency",
+      "icon": "📞",
+      "source": "Emergency Calls",
+      "text": "Citizen report: G-10 sector streets are starting to accumulate heavy water.",
+      "location": "G-10",
+      "urgency": "medium",
+      "timestamp": "17:06:58",
+      "credibility": 0.85,
+      "geolocationConf": 0.7,
+      "tags": [
+        "emergency"
+      ]
+    },
+    {
+      "id": 1005,
+      "type": "social",
+      "icon": "🐦",
+      "source": "Social Media",
+      "text": "OMG G-10 Markaz is completely flooded! Cars are submerged! People are trapped!",
+      "location": "G-10",
+      "urgency": "high",
+      "timestamp": "17:06:59",
+      "credibility": 0.6,
+      "geolocationConf": 0.6858940655498822,
+      "mentionVelocity": 21,
+      "tags": []
+    },
+    {
+      "id": 1006,
+      "type": "traffic",
+      "icon": "🚗",
+      "source": "Traffic API",
+      "text": "Khayaban-e-Iqbal near Sector G-10 is completely gridlocked. Congestion 99%.",
+      "location": "G-10",
+      "urgency": "high",
+      "timestamp": "17:06:59",
+      "credibility": 0.88,
+      "geolocationConf": 0.9,
+      "tags": [
+        "traffic"
+      ]
+    },
+    {
+      "id": 1007,
+      "type": "sensor",
+      "icon": "📊",
+      "source": "IoT Sensor",
+      "text": "G-10 Nullah Drainage Sensor — Reading: 4.8 (Threshold: 2.5)",
+      "location": "G-10",
+      "urgency": "high",
+      "timestamp": "17:07:00",
+      "credibility": 0.95,
+      "geolocationConf": 0.98,
+      "sensorReading": 4.8,
+      "sensorThreshold": 2.5,
+      "tags": [
+        "sensor"
+      ]
+    },
+    {
+      "id": 1008,
+      "type": "social",
+      "icon": "🐦",
+      "source": "Social Media",
+      "text": "Flash flooding has hit G-10 houses! Basement apartments are filled with water! We need help!",
+      "location": "G-10",
+      "urgency": "critical",
+      "timestamp": "17:07:00",
+      "credibility": 0.45,
+      "geolocationConf": 0.5687919009363449,
+      "mentionVelocity": 36,
+      "tags": []
+    },
+    {
+      "id": 1009,
+      "type": "field",
+      "icon": "📋",
+      "source": "Field Report",
+      "text": "HAZMAT & First Responder: Rapid boundary expansion of waterlogging observed. Nullah overflowing. Need immediate evacuations.",
+      "location": "G-10",
+      "urgency": "high",
+      "timestamp": "17:07:01",
+      "credibility": 0.9,
+      "geolocationConf": 0.85,
+      "verified": true,
+      "tags": [
+        "field"
+      ]
+    }
+  ],
+  "crises": [
+    {
+      "id": "CR-B495F0A1",
+      "type": "flood",
+      "typeInfo": {
+        "icon": "🌊",
+        "label": "Urban Flooding",
+        "color": "#42a5f5"
+      },
+      "confidence": 0.64,
+      "severity": "critical",
+      "severityScore": 1,
+      "location": "G-10",
+      "coords": {
+        "lat": 33.6731,
+        "lng": 73.0137,
+        "pop": 45000
+      },
+      "contradictions": [],
+      "signalCount": 9,
+      "sourceTypes": [
+        "weather",
+        "social",
+        "sensor",
+        "emergency",
+        "traffic",
+        "field"
+      ],
+      "status": "active",
+      "cluster": {
+        "location": "G-10",
+        "signals": [
+          {
+            "id": 1001,
+            "type": "weather",
+            "icon": "🌧️",
+            "source": "Weather API",
+            "text": "URGENT: Torrential cloudburst warning for Islamabad G-10 and G-11. Extreme precipitation expected.",
+            "location": "G-10",
+            "urgency": "critical",
+            "timestamp": "17:06:56",
+            "credibility": 0.92,
+            "geolocationConf": 0.95,
+            "tags": [
+              "weather"
+            ]
+          },
+          {
+            "id": 1002,
+            "type": "social",
+            "icon": "🐦",
+            "source": "Social Media",
+            "text": "Winds are picking up in G-10, sky is pitch black! Extreme rain starting! #IslamabadStorm",
+            "location": "G-10",
+            "urgency": "medium",
+            "timestamp": "17:06:57",
+            "credibility": 0.45,
+            "geolocationConf": 0.5414420547559363,
+            "mentionVelocity": 26,
+            "tags": []
+          },
+          {
+            "id": 1003,
+            "type": "sensor",
+            "icon": "📊",
+            "source": "IoT Sensor",
+            "text": "G-10 Nullah Drainage Sensor — Reading: 1.8 (Threshold: 2.5)",
+            "location": "G-10",
+            "urgency": "low",
+            "timestamp": "17:06:57",
+            "credibility": 0.95,
+            "geolocationConf": 0.98,
+            "sensorReading": 1.8,
+            "sensorThreshold": 2.5,
+            "tags": [
+              "sensor"
+            ]
+          },
+          {
+            "id": 1004,
+            "type": "emergency",
+            "icon": "📞",
+            "source": "Emergency Calls",
+            "text": "Citizen report: G-10 sector streets are starting to accumulate heavy water.",
+            "location": "G-10",
+            "urgency": "medium",
+            "timestamp": "17:06:58",
+            "credibility": 0.85,
+            "geolocationConf": 0.7,
+            "tags": [
+              "emergency"
+            ]
+          },
+          {
+            "id": 1005,
+            "type": "social",
+            "icon": "🐦",
+            "source": "Social Media",
+            "text": "OMG G-10 Markaz is completely flooded! Cars are submerged! People are trapped!",
+            "location": "G-10",
+            "urgency": "high",
+            "timestamp": "17:06:59",
+            "credibility": 0.6,
+            "geolocationConf": 0.6858940655498822,
+            "mentionVelocity": 21,
+            "tags": []
+          },
+          {
+            "id": 1006,
+            "type": "traffic",
+            "icon": "🚗",
+            "source": "Traffic API",
+            "text": "Khayaban-e-Iqbal near Sector G-10 is completely gridlocked. Congestion 99%.",
+            "location": "G-10",
+            "urgency": "high",
+            "timestamp": "17:06:59",
+            "credibility": 0.88,
+            "geolocationConf": 0.9,
+            "tags": [
+              "traffic"
+            ]
+          },
+          {
+            "id": 1007,
+            "type": "sensor",
+            "icon": "📊",
+            "source": "IoT Sensor",
+            "text": "G-10 Nullah Drainage Sensor — Reading: 4.8 (Threshold: 2.5)",
+            "location": "G-10",
+            "urgency": "high",
+            "timestamp": "17:07:00",
+            "credibility": 0.95,
+            "geolocationConf": 0.98,
+            "sensorReading": 4.8,
+            "sensorThreshold": 2.5,
+            "tags": [
+              "sensor"
+            ]
+          },
+          {
+            "id": 1008,
+            "type": "social",
+            "icon": "🐦",
+            "source": "Social Media",
+            "text": "Flash flooding has hit G-10 houses! Basement apartments are filled with water! We need help!",
+            "location": "G-10",
+            "urgency": "critical",
+            "timestamp": "17:07:00",
+            "credibility": 0.45,
+            "geolocationConf": 0.5687919009363449,
+            "mentionVelocity": 36,
+            "tags": []
+          },
+          {
+            "id": 1009,
+            "type": "field",
+            "icon": "📋",
+            "source": "Field Report",
+            "text": "HAZMAT & First Responder: Rapid boundary expansion of waterlogging observed. Nullah overflowing. Need immediate evacuations.",
+            "location": "G-10",
+            "urgency": "high",
+            "timestamp": "17:07:01",
+            "credibility": 0.9,
+            "geolocationConf": 0.85,
+            "verified": true,
+            "tags": [
+              "field"
+            ]
+          }
+        ],
+        "sourceTypes": [
+          "weather",
+          "social",
+          "sensor",
+          "emergency",
+          "traffic",
+          "field"
+        ],
+        "avgCredibility": 0.7722222222222224,
+        "avgUrgency": 2.7777777777777777,
+        "sourceDiversity": 1,
+        "contradictions": [],
+        "confidence": 0.8,
+        "signalCount": 9
+      },
+      "prediction": {
+        "affectedRadius": 3,
+        "affectedPopulation": 45000,
+        "estimatedDuration": "9 hours",
+        "peakImpactTime": "3 hours",
+        "spreadRisk": "HIGH",
+        "uncertaintyRange": "±11%"
+      }
+    }
+  ],
+  "allocations": [
+    {
+      "crisisId": "CR-B495F0A1",
+      "location": "G-10",
+      "resources": {
+        "ambulances": 5,
+        "rescue": 6,
+        "police": 5,
+        "fieldTeams": 6
+      },
+      "tradeoffs": []
+    }
+  ],
+  "simulations": [
+    {
+      "crisisId": "CR-B495F0A1",
+      "location": "G-10",
+      "actions": [
+        {
+          "action": "Emergency Dispatch",
+          "icon": "🚨",
+          "before": {
+            "desc": "No resources on-site",
+            "metric": "N/A"
+          },
+          "after": {
+            "desc": "Teams deployed",
+            "metric": "ETA: 14 min"
+          },
+          "improvement": "Full coverage",
+          "cost": "22 units",
+          "sideEffects": [
+            "Reduced reserves"
+          ]
+        },
+        {
+          "action": "Public Alert",
+          "icon": "📢",
+          "before": {
+            "desc": "Public unaware",
+            "metric": "Info gap: HIGH"
+          },
+          "after": {
+            "desc": "Alert broadcast",
+            "metric": "Coverage: ~85%"
+          },
+          "improvement": "Informed population",
+          "cost": "SMS costs",
+          "sideEffects": [
+            "Increased helpline calls"
+          ]
+        }
+      ]
+    }
+  ],
+  "stakeholderMessages": [
+    {
+      "recipient": "Public",
+      "icon": "📱",
+      "priority": "URGENT",
+      "priorityColor": "#ff3d57",
+      "body": "⚠️ CRITICAL: Urban Flooding in G-10. Avoid area. Emergency: 1122."
+    },
+    {
+      "recipient": "Emergency Services",
+      "icon": "🚒",
+      "priority": "CRITICAL",
+      "priorityColor": "#ff3d57",
+      "body": "DISPATCH — Urban Flooding at G-10. Severity: CRITICAL."
+    },
+    {
+      "recipient": "Hospitals",
+      "icon": "🏥",
+      "priority": "HIGH",
+      "priorityColor": "#ffa726",
+      "body": "ADVISORY — Prepare for Urban Flooding casualties from G-10."
+    },
+    {
+      "recipient": "Utilities",
+      "icon": "🔌",
+      "priority": "HIGH",
+      "priorityColor": "#ffa726",
+      "body": "ALERT — Check infrastructure impact at G-10."
+    },
+    {
+      "recipient": "Transport",
+      "icon": "🚌",
+      "priority": "MEDIUM",
+      "priorityColor": "#ffd54f",
+      "body": "Reroute traffic around G-10."
+    },
+    {
+      "recipient": "Media",
+      "icon": "📺",
+      "priority": "INFO",
+      "priorityColor": "#42a5f5",
+      "body": "SITREP — Urban Flooding at G-10. Confidence: 64%."
+    }
+  ],
+  "verifications": [
+    {
+      "crisisId": "CR-B495F0A1",
+      "action": "confirm",
+      "details": ""
+    }
+  ],
+  "agentTraces": [
+    {
+      "id": 1,
+      "agent": "fusion",
+      "type": "trace-fusion",
+      "message": "Ingesting 9 signals...",
+      "confidence": null,
+      "timestamp": "17:07:01"
+    },
+    {
+      "id": 2,
+      "agent": "fusion",
+      "type": "trace-fusion",
+      "message": "Cluster [G-10]: 9 signals, 6 sources, cred=0.77",
+      "confidence": 0.7952777777777778,
+      "timestamp": "17:07:01"
+    },
+    {
+      "id": 3,
+      "agent": "fusion",
+      "type": "trace-fusion",
+      "message": "Fusion: 1 cluster(s).",
+      "confidence": null,
+      "timestamp": "17:07:01"
+    },
+    {
+      "id": 4,
+      "agent": "classifier",
+      "type": "trace-classify",
+      "message": "Classifying G-10...",
+      "confidence": null,
+      "timestamp": "17:07:01"
+    },
+    {
+      "id": 5,
+      "agent": "classifier",
+      "type": "trace-classify",
+      "message": "✅ 🌊 Urban Flooding at G-10 | CRITICAL | 64%",
+      "confidence": 0.64,
+      "timestamp": "17:07:01"
+    },
+    {
+      "id": 6,
+      "agent": "predictor",
+      "type": "trace-predict",
+      "message": "📊 G-10: Radius=3km, Pop=45,000",
+      "confidence": 0.64,
+      "timestamp": "17:07:02"
+    },
+    {
+      "id": 7,
+      "agent": "allocator",
+      "type": "trace-allocate",
+      "message": "Allocating for 1 crises...",
+      "confidence": null,
+      "timestamp": "17:07:02"
+    },
+    {
+      "id": 8,
+      "agent": "allocator",
+      "type": "trace-allocate",
+      "message": "📦 G-10: 5 Ambulances, 6 Rescue Teams, 5 Police Units, 6 Field Teams",
+      "confidence": null,
+      "timestamp": "17:07:02"
+    },
+    {
+      "id": 9,
+      "agent": "simulator",
+      "type": "trace-simulate",
+      "message": "🧪 G-10: 2 actions modeled.",
+      "confidence": null,
+      "timestamp": "17:07:02"
+    },
+    {
+      "id": 10,
+      "agent": "notifier",
+      "type": "trace-notify",
+      "message": "📢 G-10: 6 notifications generated.",
+      "confidence": null,
+      "timestamp": "17:07:02"
+    },
+    {
+      "id": 11,
+      "agent": "verifier",
+      "type": "trace-verify",
+      "message": "✅ G-10: Confirmed.",
+      "confidence": null,
+      "timestamp": "17:07:02"
+    }
+  ],
+  "threatLevel": "CRITICAL",
+  "resources": {
+    "ambulances": {
+      "icon": "🚑",
+      "total": 24,
+      "available": 19,
+      "label": "Ambulances",
+      "color": "#ff3d57"
+    },
+    "police": {
+      "icon": "🚔",
+      "total": 40,
+      "available": 35,
+      "label": "Police Units",
+      "color": "#42a5f5"
+    },
+    "rescue": {
+      "icon": "🚒",
+      "total": 16,
+      "available": 10,
+      "label": "Rescue Teams",
+      "color": "#ffa726"
+    },
+    "shelters": {
+      "icon": "🏠",
+      "total": 8,
+      "available": 8,
+      "label": "Shelters",
+      "color": "#4caf50"
+    },
+    "generators": {
+      "icon": "⚡",
+      "total": 20,
+      "available": 20,
+      "label": "Generators",
+      "color": "#ffd54f"
+    },
+    "waterTankers": {
+      "icon": "💧",
+      "total": 12,
+      "available": 12,
+      "label": "Water Tankers",
+      "color": "#26c6da"
+    },
+    "fieldTeams": {
+      "icon": "👷",
+      "total": 30,
+      "available": 24,
+      "label": "Field Teams",
+      "color": "#ab47bc"
+    },
+    "drones": {
+      "icon": "📡",
+      "total": 10,
+      "available": 10,
+      "label": "Survey Drones",
+      "color": "#78909c"
+    }
+  },
+  "activeScenario": "cinematic-hackathon",
+  "weather": {
+    "temp": 40,
+    "condition": "Clear",
+    "humidity": 31,
+    "wind": 3.77
+  }
+}
